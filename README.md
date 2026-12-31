@@ -17,3 +17,5 @@ Cada `.cpp` é um programa. Eles são para Windows e usam a biblioteca `conio2`,
 | `09 - Busca e Ordenacao` | busca exaustiva, com sentinela, sequencial indexada e binária, inserção, bolha e seleção direta |
 | `10 - Arquivos Binarios` | alunos, disciplinas e notas em arquivos, com exclusão lógica e física |
 | `11 - Dicionario` | dicionário com tradução de palavras e frases |
+| `12 - Jogo` | jogo de tiro no terminal com cadastro de jogadores e pontuação, feito em dupla |
+| `13 - Pizzaria` | clientes, pizzas, motoqueiros e pedidos em arquivos binários, feito em dupla |
