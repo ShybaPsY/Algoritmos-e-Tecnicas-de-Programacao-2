@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.dat
+*.dev
+*.layout
+Makefile.win
